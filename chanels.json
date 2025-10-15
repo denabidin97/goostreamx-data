@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ssc1",
+    "name": "SSC Sports 1",
+    "logo": "https://i.ibb.co/d5KXK6T/ssc1.png",
+    "url": "https://shakas.govoet.my.id/?id=SSC1",
+    "status": "Online"
+  },
+  {
+    "id": "ssc2",
+    "name": "SSC Sports 2",
+    "logo": "https://i.ibb.co/2qVY61S/ssc2.png",
+    "url": "https://shakas.govoet.my.id/?id=SSC2",
+    "status": "Online"
+  },
+  {
+    "id": "ssc3",
+    "name": "SSC Sports 3",
+    "logo": "https://i.ibb.co/WpLnwRN/ssc3.png",
+    "url": "https://shakas.govoet.my.id/?id=SSC3",
+    "status": "Online"
+  },
+  {
+    "id": "ssc4",
+    "name": "SSC Sports 4",
+    "logo": "https://i.ibb.co/0hwdSbD/ssc4.png",
+    "url": "https://shakas.govoet.my.id/?id=SSC4",
+    "status": "Online"
+  },
+  {
+    "id": "ssc5",
+    "name": "SSC Sports 5",
+    "logo": "https://i.ibb.co/8m9Czd5/ssc5.png",
+    "url": "https://shakas.govoet.my.id/?id=SSC5",
+    "status": "Online"
+  },
+  {
+    "id": "sctv",
+    "name": "SCTV",
+    "logo": "https://upload.wikimedia.org/wikipedia/id/7/78/SCTV_Logo.svg",
+    "url": "https://librani.govoet.my.id/?id=sctv",
+    "status": "Online"
+  },
+  {
+    "id": "indosiar",
+    "name": "Indosiar",
+    "logo": "https://upload.wikimedia.org/wikipedia/id/8/82/Indosiar_Logo.svg",
+    "url": "https://librani.govoet.my.id/?id=indosiar",
+    "status": "Online"
+  },
+  {
+    "id": "trans7",
+    "name": "Trans7",
+    "logo": "https://upload.wikimedia.org/wikipedia/id/8/84/Trans7_logo_2013.svg",
+    "url": "https://librani.govoet.my.id/?id=trans7",
+    "status": "Online"
+  },
+  {
+    "id": "tvone",
+    "name": "TV One",
+    "logo": "https://upload.wikimedia.org/wikipedia/id/d/dd/TV_One_logo.svg",
+    "url": "https://librani.govoet.my.id/?id=tvone",
+    "status": "Online"
+  },
+  {
+    "id": "kompas",
+    "name": "KOMPAS TV",
+    "logo": "https://upload.wikimedia.org/wikipedia/id/2/2c/Kompas_TV_logo_2017.svg",
+    "url": "https://librani.govoet.my.id/?id=kompas",
+    "status": "Online"
+  }
+]
